@@ -1,0 +1,5 @@
+# Pusat Ghost Pro kablolu fare (3554:f511) ve 2.4G alıcı (3554:f512).
+# TAG+="uaccess": systemd-logind, masaüstü oturumundaki kullanıcıya hidraw
+# düğümü için erişim verir; dünya yazılabilir izin gerekmez.
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3554", ATTRS{idProduct}=="f511", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3554", ATTRS{idProduct}=="f512", TAG+="uaccess"

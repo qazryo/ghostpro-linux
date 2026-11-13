@@ -1,0 +1,9 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=Pusat Ghost Pro
+Comment=Fare pil durumu ve RGB ayarları
+Exec=ghostpro-gui
+Icon=input-mouse
+Terminal=false
+Categories=Utility;HardwareSettings;
