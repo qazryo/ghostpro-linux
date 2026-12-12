@@ -19,7 +19,7 @@ Desteklenen USB kimlikleri: `3554:f511` (kablolu fare) ve `3554:f512` (2.4G alı
 - Protokol, üretici sürücüsünün (`Mouse Drive Beta`) .NET/yerel kodundan incelenerek çıkarıldı; adres haritası ve sağlama formülleri oradan doğrulandı.
 - Birim testleri (`python3 -m unittest discover -s tests`) geçiyor; cihaz iletişimi sahte bir fare üzerinde test edildi.
 - Alıcının (`3554:f512`) yapılandırma kanalı, cihaz taramasında doğrulandı.
-- **Pil okuma ve RGB yazma gerçek fare üzerinde henüz test edilmedi.** Linux'ta `/dev/hidraw*` düğümleri yalnızca root'a açık; bu yüzden udev kuralını bir kez kurmanız gerekiyor. Kurulumdan sonra önce `battery` ve `backup` komutlarını deneyin, RGB yazmalarını ondan sonra kullanın.
+- **Pil okuma ve RGB yazma gerçek fare üzerinde çalıştı ve doğrulandı.** Linux'ta `/dev/hidraw*` erişimi için udev kuralını bir kez kurmanız gerekiyor. Flash belleğe yazmadan önce yedek alın.
 - Bu proje Monster, Pusat veya Compx ile bağlantılı değildir ve resmi bir ürün değildir. Yazma işlemleri flash belleğe kalıcı olarak yazar; kendi sorumluluğunuzda kullanın ve ilk kullanımdan önce yedek alın.
 
 ## Gereksinimler
